@@ -30,7 +30,7 @@ As notas de aula serão atualizadas à medida que o curso avançar.
 - Aula 09: Método dos Momentos;              <!-- 1 aula  -->
   
 - [Aula 10](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/aulas/Aula10.pdf): Intervalos de Confiança; <!-- 3 aulas + 1 extra de IC + estatística suficiente; EMV e MoM e estatística suficiente  -->
-- [Aula 11](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/aulas/Aula11.pdf) (handwritten notes): Teste de Hipóteses (handwritten notes) <!-- 4 aulas -->                                                                                                    
+- [Aula 11](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/aulas/Aula11.pdf) (handwritten notes): Teste de Hipóteses <!-- 4 aulas -->                                                                                                    
 
 <!--
 ## Listas de Exercícios
