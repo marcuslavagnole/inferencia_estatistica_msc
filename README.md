@@ -31,8 +31,9 @@ As notas de aula serão atualizadas à medida que o curso avançar.
   
 - [Aula 10](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/aulas/Aula10.pdf): Intervalos de Confiança; <!-- 3 aulas + 1 extra de IC + estatística suficiente; EMV e MoM e estatística suficiente  -->
 - [Aula 11](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/aulas/Aula11.pdf) (handwritten notes): Testes de Hipóteses; <!-- 4 aulas -->
-  - Exercícios - KN, Ch12: 1, 9, 10, 11, 15, 16, 17, 21, 22, 24, 25, 27 e 29.                                                                                                  
-
+  - Exercícios - KN, Ch12: 1, 9, 10, 11, 15, 16, 17, 21, 22, 24, 25, 27 e 29.
+- [Aula 12](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/aulas/Aula12.pdf) (handwritten notes): Testes de Hipóteses II; <!-- 2 aulas -->
+  - Exercícios - KN, Ch17: 2, 4, 5, 8a, 8b, 9a, 10a, 13a, 13b; Extra: Nos itens 9 e 10, calcular a distribuição assintótica da estatística $2\log\lambda$ sob $H_0$. No exercício 10, considere $r>0$.                                                                                                  
 <!--
 ## Listas de Exercícios
 
