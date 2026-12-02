@@ -54,6 +54,7 @@ As [listas de exercícios](https://github.com/marcuslavagnole/inferencia_estatis
 
 - [Teste 01](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/testes/Teste01.pdf): Suficiência, Família Exponencial, Ancilaridade e Completude;
 - [Teste 02](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/testes/Teste02.pdf): Estimadores; Informação de Fisher; Método Delta;
+- [Teste 03](https://github.com/marcuslavagnole/inferencia_estatistica_msc/blob/main/testes/Teste03.pdf): Intervalos de Confiança;
 
 ## Listas
 
